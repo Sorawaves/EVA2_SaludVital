@@ -8,19 +8,77 @@
 
 ---
 
-## 🚀 Inicio Rápido
+## � Instalación desde GitHub
 
-### 1. Activar entorno virtual
-```powershell
-.\eva2\Scripts\Activate
+### Requisitos Previos
+- Python 3.10 o superior
+- PostgreSQL 12 o superior
+- Git
+
+### Pasos de Instalación
+
+#### 1. Clonar el repositorio
+```bash
+git clone https://github.com/Sorawaves/EVA2_SaludVital.git
+cd EVA2_SaludVital
 ```
 
-### 2. Iniciar servidor
-```powershell
+#### 2. Crear y activar entorno virtual
+```bash
+# Windows
+python -m venv eva2
+.\eva2\Scripts\activate
+
+# Linux/Mac
+python3 -m venv eva2
+source eva2/bin/activate
+```
+
+#### 3. Instalar dependencias
+```bash
+pip install -r requirements.txt
+```
+
+#### 4. Configurar variables de entorno
+Crear archivo `.env` en la raíz del proyecto (copiar desde `.env.example`):
+```env
+SECRET_KEY=tu-clave-secreta-aqui
+DEBUG=True
+ALLOWED_HOSTS=localhost,127.0.0.1
+
+DB_NAME=salud_vital_db
+DB_USER=postgres
+DB_PASSWORD=TU_PASSWORD_POSTGRESQL
+DB_HOST=localhost
+DB_PORT=5432
+```
+
+#### 5. Crear base de datos en PostgreSQL
+```sql
+CREATE DATABASE salud_vital_db;
+```
+
+#### 6. Ejecutar migraciones
+```bash
+python manage.py migrate
+```
+
+#### 7. Cargar datos de prueba (opcional)
+```bash
+python manage.py loaddata clinica/fixtures/initial_data.json
+```
+
+#### 8. Crear superusuario
+```bash
+python manage.py createsuperuser
+```
+
+#### 9. Iniciar servidor
+```bash
 python manage.py runserver
 ```
 
-### 3. Acceder al sistema
+#### 10. Acceder al sistema
 - **Web:** http://127.0.0.1:8000/
 - **API:** http://127.0.0.1:8000/api/
 - **Documentación:** http://127.0.0.1:8000/docs/
