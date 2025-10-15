@@ -1,0 +1,602 @@
+[
+  {
+    "model": "clinica.especialidad",
+    "pk": 1,
+    "fields": {
+      "nombre": "Cardiología",
+      "descripcion": "Especialidad médica que se ocupa del estudio, diagnóstico y tratamiento de las enfermedades del corazón y del aparato circulatorio."
+    }
+  },
+  {
+    "model": "clinica.especialidad",
+    "pk": 2,
+    "fields": {
+      "nombre": "Pediatría",
+      "descripcion": "Rama de la medicina que se especializa en la salud y las enfermedades de los niños desde el nacimiento hasta la adolescencia."
+    }
+  },
+  {
+    "model": "clinica.especialidad",
+    "pk": 3,
+    "fields": {
+      "nombre": "Medicina General",
+      "descripcion": "Atención médica integral para pacientes adultos, abarcando diagnóstico, tratamiento y prevención de enfermedades comunes."
+    }
+  },
+  {
+    "model": "clinica.especialidad",
+    "pk": 4,
+    "fields": {
+      "nombre": "Traumatología",
+      "descripcion": "Especialidad que se dedica al estudio y tratamiento de las lesiones del aparato locomotor: huesos, articulaciones, músculos y tendones."
+    }
+  },
+  {
+    "model": "clinica.aseguradora",
+    "pk": 1,
+    "fields": {
+      "nombre": "FONASA",
+      "telefono": "+56 2 2575 4000",
+      "direccion": "Monjitas 675, Santiago, Chile"
+    }
+  },
+  {
+    "model": "clinica.aseguradora",
+    "pk": 2,
+    "fields": {
+      "nombre": "ISAPRE Consalud",
+      "telefono": "+56 2 2680 7000",
+      "direccion": "Av. Apoquindo 3500, Las Condes, Santiago"
+    }
+  },
+  {
+    "model": "clinica.aseguradora",
+    "pk": 3,
+    "fields": {
+      "nombre": "ISAPRE Banmédica",
+      "telefono": "+56 2 2420 8000",
+      "direccion": "Av. Apoquindo 3600, Las Condes, Santiago"
+    }
+  },
+  {
+    "model": "clinica.aseguradora",
+    "pk": 4,
+    "fields": {
+      "nombre": "ISAPRE Cruz Blanca",
+      "telefono": "+56 600 390 0000",
+      "direccion": "Mac Iver 223, Santiago Centro"
+    }
+  },
+  {
+    "model": "clinica.medico",
+    "pk": 1,
+    "fields": {
+      "nombre": "Dr. Carlos Muñoz Vera",
+      "rut": "15234567-8",
+      "telefono": "+56 9 8765 4321",
+      "especialidad": 1,
+      "tipo_contrato": "PLANTILLA"
+    }
+  },
+  {
+    "model": "clinica.medico",
+    "pk": 2,
+    "fields": {
+      "nombre": "Dra. María González López",
+      "rut": "16345678-9",
+      "telefono": "+56 9 7654 3210",
+      "especialidad": 2,
+      "tipo_contrato": "CONTRATO"
+    }
+  },
+  {
+    "model": "clinica.medico",
+    "pk": 3,
+    "fields": {
+      "nombre": "Dr. Juan Pérez Castro",
+      "rut": "14567890-1",
+      "telefono": "+56 9 6543 2109",
+      "especialidad": 3,
+      "tipo_contrato": "PLANTILLA"
+    }
+  },
+  {
+    "model": "clinica.medico",
+    "pk": 4,
+    "fields": {
+      "nombre": "Dra. Ana Silva Rojas",
+      "rut": "17890123-4",
+      "telefono": "+56 9 5432 1098",
+      "especialidad": 4,
+      "tipo_contrato": "PART_TIME"
+    }
+  },
+  {
+    "model": "clinica.medico",
+    "pk": 5,
+    "fields": {
+      "nombre": "Dr. Roberto Fernández Díaz",
+      "rut": "13456789-0",
+      "telefono": "+56 9 4321 0987",
+      "especialidad": 1,
+      "tipo_contrato": "HONORARIOS"
+    }
+  },
+  {
+    "model": "clinica.medico",
+    "pk": 6,
+    "fields": {
+      "nombre": "Dra. Patricia Torres Núñez",
+      "rut": "18123456-7",
+      "telefono": "+56 9 3210 9876",
+      "especialidad": 3,
+      "tipo_contrato": "CONTRATO"
+    }
+  },
+  {
+    "model": "clinica.paciente",
+    "pk": 1,
+    "fields": {
+      "nombre": "Pedro Sánchez Morales",
+      "rut": "19876543-2",
+      "fecha_nacimiento": "1985-03-15",
+      "telefono": "+56 9 9876 5432",
+      "direccion": "Los Aromos 234, Providencia, Santiago",
+      "aseguradora": 1
+    }
+  },
+  {
+    "model": "clinica.paciente",
+    "pk": 2,
+    "fields": {
+      "nombre": "Camila Ramírez Vega",
+      "rut": "20123456-8",
+      "fecha_nacimiento": "1990-07-22",
+      "telefono": "+56 9 8765 4321",
+      "direccion": "Santa Rosa 567, La Florida, Santiago",
+      "aseguradora": 2
+    }
+  },
+  {
+    "model": "clinica.paciente",
+    "pk": 3,
+    "fields": {
+      "nombre": "Luis Martínez Campos",
+      "rut": "18654321-0",
+      "fecha_nacimiento": "1978-11-05",
+      "telefono": "+56 9 7654 3210",
+      "direccion": "Av. Grecia 1200, Ñuñoa, Santiago",
+      "aseguradora": 3
+    }
+  },
+  {
+    "model": "clinica.paciente",
+    "pk": 4,
+    "fields": {
+      "nombre": "Francisca López Bravo",
+      "rut": "21234567-9",
+      "fecha_nacimiento": "1995-01-30",
+      "telefono": "+56 9 6543 2109",
+      "direccion": "Los Conquistadores 890, Providencia, Santiago",
+      "aseguradora": 2
+    }
+  },
+  {
+    "model": "clinica.paciente",
+    "pk": 5,
+    "fields": {
+      "nombre": "Jorge Castro Herrera",
+      "rut": "17890123-5",
+      "fecha_nacimiento": "1982-09-18",
+      "telefono": "+56 9 5432 1098",
+      "direccion": "General Velásquez 456, Estación Central, Santiago",
+      "aseguradora": 1
+    }
+  },
+  {
+    "model": "clinica.paciente",
+    "pk": 6,
+    "fields": {
+      "nombre": "Valentina Rojas Pinto",
+      "rut": "22345678-0",
+      "fecha_nacimiento": "2000-05-12",
+      "telefono": "+56 9 4321 0987",
+      "direccion": "Macul 3450, Macul, Santiago",
+      "aseguradora": 4
+    }
+  },
+  {
+    "model": "clinica.paciente",
+    "pk": 7,
+    "fields": {
+      "nombre": "Andrés Vargas Silva",
+      "rut": "16789012-3",
+      "fecha_nacimiento": "1975-12-08",
+      "telefono": "+56 9 3210 9876",
+      "direccion": "Irarrázaval 2300, Ñuñoa, Santiago",
+      "aseguradora": 3
+    }
+  },
+  {
+    "model": "clinica.paciente",
+    "pk": 8,
+    "fields": {
+      "nombre": "Carolina Núñez Reyes",
+      "rut": "19456789-1",
+      "fecha_nacimiento": "1988-04-25",
+      "telefono": "+56 9 2109 8765",
+      "direccion": "Los Leones 678, Providencia, Santiago",
+      "aseguradora": 2
+    }
+  },
+  {
+    "model": "clinica.paciente",
+    "pk": 9,
+    "fields": {
+      "nombre": "Ricardo Fuentes Méndez",
+      "rut": "15678901-2",
+      "fecha_nacimiento": "1970-08-14",
+      "telefono": "+56 9 1098 7654",
+      "direccion": "Gran Avenida 4567, San Miguel, Santiago",
+      "aseguradora": 1
+    }
+  },
+  {
+    "model": "clinica.paciente",
+    "pk": 10,
+    "fields": {
+      "nombre": "Isabel Contreras Muñoz",
+      "rut": "23456789-1",
+      "fecha_nacimiento": "2005-02-20",
+      "telefono": "+56 9 0987 6543",
+      "direccion": "Vicuña Mackenna 1890, La Florida, Santiago",
+      "aseguradora": 4
+    }
+  },
+  {
+    "model": "clinica.medicamento",
+    "pk": 1,
+    "fields": {
+      "nombre": "Paracetamol 500mg",
+      "via_administracion": "ORAL",
+      "stock": 150
+    }
+  },
+  {
+    "model": "clinica.medicamento",
+    "pk": 2,
+    "fields": {
+      "nombre": "Ibuprofeno 400mg",
+      "via_administracion": "ORAL",
+      "stock": 200
+    }
+  },
+  {
+    "model": "clinica.medicamento",
+    "pk": 3,
+    "fields": {
+      "nombre": "Amoxicilina 500mg",
+      "via_administracion": "ORAL",
+      "stock": 80
+    }
+  },
+  {
+    "model": "clinica.medicamento",
+    "pk": 4,
+    "fields": {
+      "nombre": "Losartán 50mg",
+      "via_administracion": "ORAL",
+      "stock": 120
+    }
+  },
+  {
+    "model": "clinica.medicamento",
+    "pk": 5,
+    "fields": {
+      "nombre": "Atorvastatina 20mg",
+      "via_administracion": "ORAL",
+      "stock": 95
+    }
+  },
+  {
+    "model": "clinica.medicamento",
+    "pk": 6,
+    "fields": {
+      "nombre": "Salbutamol Inhalador",
+      "via_administracion": "INHALADA",
+      "stock": 45
+    }
+  },
+  {
+    "model": "clinica.medicamento",
+    "pk": 7,
+    "fields": {
+      "nombre": "Diclofenaco Gel 1%",
+      "via_administracion": "TOPICA",
+      "stock": 60
+    }
+  },
+  {
+    "model": "clinica.medicamento",
+    "pk": 8,
+    "fields": {
+      "nombre": "Insulina Glargina",
+      "via_administracion": "SC",
+      "stock": 30
+    }
+  },
+  {
+    "model": "clinica.consultamedica",
+    "pk": 1,
+    "fields": {
+      "paciente": 1,
+      "medico": 1,
+      "fecha_hora": "2025-10-01T10:30:00Z",
+      "motivo": "Dolor de pecho y palpitaciones",
+      "diagnostico": "Arritmia cardíaca leve. Se prescribe tratamiento farmacológico y seguimiento."
+    }
+  },
+  {
+    "model": "clinica.consultamedica",
+    "pk": 2,
+    "fields": {
+      "paciente": 2,
+      "medico": 2,
+      "fecha_hora": "2025-10-02T09:00:00Z",
+      "motivo": "Control de salud infantil",
+      "diagnostico": "Paciente pediátrico en buen estado de salud. Vacunas al día."
+    }
+  },
+  {
+    "model": "clinica.consultamedica",
+    "pk": 3,
+    "fields": {
+      "paciente": 3,
+      "medico": 3,
+      "fecha_hora": "2025-10-03T14:15:00Z",
+      "motivo": "Cefalea persistente y fatiga",
+      "diagnostico": "Cefalea tensional. Se recomienda manejo del estrés y analgésicos."
+    }
+  },
+  {
+    "model": "clinica.consultamedica",
+    "pk": 4,
+    "fields": {
+      "paciente": 4,
+      "medico": 4,
+      "fecha_hora": "2025-10-04T11:00:00Z",
+      "motivo": "Dolor en rodilla izquierda tras caída",
+      "diagnostico": "Esguince de ligamento lateral. Reposo e inmovilización parcial."
+    }
+  },
+  {
+    "model": "clinica.consultamedica",
+    "pk": 5,
+    "fields": {
+      "paciente": 5,
+      "medico": 1,
+      "fecha_hora": "2025-10-05T15:30:00Z",
+      "motivo": "Control de hipertensión arterial",
+      "diagnostico": "Hipertensión controlada. Continuar con tratamiento actual."
+    }
+  },
+  {
+    "model": "clinica.consultamedica",
+    "pk": 6,
+    "fields": {
+      "paciente": 6,
+      "medico": 3,
+      "fecha_hora": "2025-10-06T10:00:00Z",
+      "motivo": "Dolor abdominal y náuseas",
+      "diagnostico": "Gastritis aguda. Dieta blanda y protector gástrico."
+    }
+  },
+  {
+    "model": "clinica.consultamedica",
+    "pk": 7,
+    "fields": {
+      "paciente": 7,
+      "medico": 5,
+      "fecha_hora": "2025-10-07T16:00:00Z",
+      "motivo": "Revisión cardiológica anual",
+      "diagnostico": "Estado cardiovascular estable. Mantener hábitos saludables."
+    }
+  },
+  {
+    "model": "clinica.consultamedica",
+    "pk": 8,
+    "fields": {
+      "paciente": 8,
+      "medico": 6,
+      "fecha_hora": "2025-10-08T09:30:00Z",
+      "motivo": "Infección respiratoria",
+      "diagnostico": "Bronquitis aguda. Tratamiento con antibióticos."
+    }
+  },
+  {
+    "model": "clinica.consultamedica",
+    "pk": 9,
+    "fields": {
+      "paciente": 9,
+      "medico": 4,
+      "fecha_hora": "2025-10-09T13:00:00Z",
+      "motivo": "Dolor lumbar crónico",
+      "diagnostico": "Lumbalgia mecánica. Fisioterapia y analgésicos."
+    }
+  },
+  {
+    "model": "clinica.consultamedica",
+    "pk": 10,
+    "fields": {
+      "paciente": 10,
+      "medico": 2,
+      "fecha_hora": "2025-10-10T10:30:00Z",
+      "motivo": "Control pediátrico de rutina",
+      "diagnostico": "Desarrollo normal según edad. Reforzar alimentación saludable."
+    }
+  },
+  {
+    "model": "clinica.tratamiento",
+    "pk": 1,
+    "fields": {
+      "consulta": 1,
+      "descripcion": "Reposo relativo. Evitar esfuerzos físicos intensos. Control en 15 días.",
+      "duracion_dias": 15
+    }
+  },
+  {
+    "model": "clinica.tratamiento",
+    "pk": 2,
+    "fields": {
+      "consulta": 3,
+      "descripcion": "Técnicas de relajación. Reducir consumo de cafeína. Ejercicio moderado.",
+      "duracion_dias": 30
+    }
+  },
+  {
+    "model": "clinica.tratamiento",
+    "pk": 3,
+    "fields": {
+      "consulta": 4,
+      "descripcion": "Inmovilización con vendaje elástico. Aplicar hielo 3 veces al día. Reposo deportivo.",
+      "duracion_dias": 21
+    }
+  },
+  {
+    "model": "clinica.tratamiento",
+    "pk": 4,
+    "fields": {
+      "consulta": 6,
+      "descripcion": "Dieta blanda, evitar irritantes gástricos. Comidas pequeñas y frecuentes.",
+      "duracion_dias": 14
+    }
+  },
+  {
+    "model": "clinica.tratamiento",
+    "pk": 5,
+    "fields": {
+      "consulta": 8,
+      "descripcion": "Reposo en casa. Hidratación abundante. Evitar exposición al frío.",
+      "duracion_dias": 10
+    }
+  },
+  {
+    "model": "clinica.tratamiento",
+    "pk": 6,
+    "fields": {
+      "consulta": 9,
+      "descripcion": "Fisioterapia 3 sesiones semanales. Ejercicios de estiramiento lumbar.",
+      "duracion_dias": 60
+    }
+  },
+  {
+    "model": "clinica.recetamedica",
+    "pk": 1,
+    "fields": {
+      "consulta": 1,
+      "medicamento": 4,
+      "dosis": "50mg",
+      "frecuencia": "1 vez al día por la mañana",
+      "duracion": 30
+    }
+  },
+  {
+    "model": "clinica.recetamedica",
+    "pk": 2,
+    "fields": {
+      "consulta": 3,
+      "medicamento": 1,
+      "dosis": "500mg",
+      "frecuencia": "Cada 8 horas según necesidad",
+      "duracion": 7
+    }
+  },
+  {
+    "model": "clinica.recetamedica",
+    "pk": 3,
+    "fields": {
+      "consulta": 4,
+      "medicamento": 2,
+      "dosis": "400mg",
+      "frecuencia": "Cada 8 horas",
+      "duracion": 10
+    }
+  },
+  {
+    "model": "clinica.recetamedica",
+    "pk": 4,
+    "fields": {
+      "consulta": 4,
+      "medicamento": 7,
+      "dosis": "Aplicar capa fina",
+      "frecuencia": "3 veces al día en la zona afectada",
+      "duracion": 21
+    }
+  },
+  {
+    "model": "clinica.recetamedica",
+    "pk": 5,
+    "fields": {
+      "consulta": 5,
+      "medicamento": 4,
+      "dosis": "50mg",
+      "frecuencia": "1 vez al día",
+      "duracion": 90
+    }
+  },
+  {
+    "model": "clinica.recetamedica",
+    "pk": 6,
+    "fields": {
+      "consulta": 6,
+      "medicamento": 1,
+      "dosis": "500mg",
+      "frecuencia": "Cada 8 horas",
+      "duracion": 5
+    }
+  },
+  {
+    "model": "clinica.recetamedica",
+    "pk": 7,
+    "fields": {
+      "consulta": 7,
+      "medicamento": 5,
+      "dosis": "20mg",
+      "frecuencia": "1 vez al día por la noche",
+      "duracion": 90
+    }
+  },
+  {
+    "model": "clinica.recetamedica",
+    "pk": 8,
+    "fields": {
+      "consulta": 8,
+      "medicamento": 3,
+      "dosis": "500mg",
+      "frecuencia": "Cada 8 horas",
+      "duracion": 7
+    }
+  },
+  {
+    "model": "clinica.recetamedica",
+    "pk": 9,
+    "fields": {
+      "consulta": 9,
+      "medicamento": 2,
+      "dosis": "400mg",
+      "frecuencia": "Cada 12 horas",
+      "duracion": 14
+    }
+  },
+  {
+    "model": "clinica.recetamedica",
+    "pk": 10,
+    "fields": {
+      "consulta": 9,
+      "medicamento": 7,
+      "dosis": "Aplicar",
+      "frecuencia": "2 veces al día en zona lumbar",
+      "duracion": 30
+    }
+  }
+]

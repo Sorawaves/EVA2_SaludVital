@@ -1,0 +1,61 @@
+<!--
+Template genérico reutilizable para vista de detalle.
+
+Aplicación: clinica
+Proyecto: Sistema de Salud Vital - EVA2 Backend
+Autor: Estudiante - Sección Backend
+Fecha: Octubre 2025
+Propósito: Plantilla genérica para mostrar detalles de un registro.
+          Recibe contexto: object, title, fields_display, back_url
+-->
+{% extends 'clinica/base.html' %}
+{% load clinica_tags %}
+
+{% block title %}{{ title|default:"Detalle" }} - Salud Vital{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-8 offset-lg-2">
+        <div class="card">
+            <div class="card-header bg-info text-white">
+                <h4 class="mb-0">
+                    <i class="fas fa-info-circle"></i> 
+                    {{ title|default:"Detalle del Registro" }}
+                </h4>
+            </div>
+            <div class="card-body">
+                <dl class="row">
+                    {% for field_name, field_label in fields_display.items %}
+                        <dt class="col-sm-4">{{ field_label }}:</dt>
+                        <dd class="col-sm-8">
+                            {% with field_value=object|getattr:field_name %}
+                                {{ field_value|default:"-" }}
+                            {% endwith %}
+                        </dd>
+                    {% endfor %}
+                </dl>
+
+                <hr>
+
+                <div class="d-flex justify-content-between">
+                    <a href="{{ back_url }}" class="btn btn-secondary">
+                        <i class="fas fa-arrow-left"></i> Volver
+                    </a>
+                    <div>
+                        {% if update_url %}
+                            <a href="{{ update_url }}" class="btn btn-warning">
+                                <i class="fas fa-edit"></i> Editar
+                            </a>
+                        {% endif %}
+                        {% if delete_url %}
+                            <a href="{{ delete_url }}" class="btn btn-danger">
+                                <i class="fas fa-trash"></i> Eliminar
+                            </a>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

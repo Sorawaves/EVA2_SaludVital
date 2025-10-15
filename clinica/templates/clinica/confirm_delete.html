@@ -1,0 +1,67 @@
+<!--
+Template genérico reutilizable para confirmación de eliminación.
+
+Aplicación: clinica
+Proyecto: Sistema de Salud Vital - EVA2 Backend
+Autor: Estudiante - Sección Backend
+Fecha: Octubre 2025
+Propósito: Plantilla genérica para confirmar eliminación de registros.
+          Recibe contexto: object, cancel_url, title
+-->
+{% extends 'clinica/base.html' %}
+
+{% block title %}Confirmar Eliminación - Salud Vital{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-6">
+        <div class="card border-danger">
+            <div class="card-header bg-danger text-white">
+                <h4 class="mb-0">
+                    <i class="fas fa-exclamation-triangle"></i> 
+                    Confirmar Eliminación
+                </h4>
+            </div>
+            <div class="card-body">
+                <div class="alert alert-warning">
+                    <i class="fas fa-exclamation-circle"></i>
+                    <strong>¡Atención!</strong> Esta acción no se puede deshacer.
+                </div>
+
+                <p class="lead">¿Está seguro que desea eliminar el siguiente registro?</p>
+                
+                <div class="card bg-light mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">{{ title|default:"Registro" }}</h5>
+                        <p class="card-text">
+                            <strong>{{ object }}</strong>
+                        </p>
+                        
+                        {% if object_details %}
+                            <hr>
+                            <dl class="row mb-0">
+                                {% for label, value in object_details.items %}
+                                    <dt class="col-sm-4">{{ label }}:</dt>
+                                    <dd class="col-sm-8">{{ value }}</dd>
+                                {% endfor %}
+                            </dl>
+                        {% endif %}
+                    </div>
+                </div>
+
+                <form method="post">
+                    {% csrf_token %}
+                    <div class="d-flex justify-content-between">
+                        <a href="{{ cancel_url }}" class="btn btn-secondary">
+                            <i class="fas fa-arrow-left"></i> Cancelar
+                        </a>
+                        <button type="submit" class="btn btn-danger">
+                            <i class="fas fa-trash"></i> Sí, eliminar
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

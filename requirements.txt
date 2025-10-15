@@ -1,0 +1,28 @@
+# Requirements para proyecto Salud Vital - EVA2 Backend
+# Entorno virtual: eva2
+# Python: 3.10+
+
+# Django Core
+Django==4.2.7
+djangorestframework==3.14.0
+
+# Base de datos PostgreSQL
+psycopg2-binary==2.9.9
+
+# Filtros y búsqueda
+django-filter==23.3
+
+# Documentación API (Swagger/OpenAPI)
+drf-yasg==1.21.7
+
+# Variables de entorno
+python-decouple==3.8
+
+# CORS (opcional para frontend separado)
+django-cors-headers==4.3.0
+
+# Paginación y validación
+django-extensions==3.2.3
+
+# Testing
+coverage==7.3.2

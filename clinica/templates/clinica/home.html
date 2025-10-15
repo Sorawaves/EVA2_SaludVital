@@ -1,0 +1,130 @@
+<!--
+Página de inicio del Sistema de Salud Vital.
+
+Aplicación: clinica
+Proyecto: Sistema de Salud Vital - EVA2 Backend
+Autor: Estudiante - Sección Backend
+Fecha: Octubre 2025
+Propósito: Dashboard principal con accesos rápidos a las funcionalidades.
+-->
+{% extends 'clinica/base.html' %}
+
+{% block title %}Inicio - Sistema de Salud Vital{% endblock %}
+
+{% block content %}
+<div class="jumbotron bg-light p-5 rounded">
+    <h1 class="display-4">
+        <i class="fas fa-heartbeat text-danger"></i> 
+        Sistema de Salud Vital
+    </h1>
+    <p class="lead">
+        Plataforma integral para la gestión de clínica médica
+    </p>
+    <hr class="my-4">
+    <p>
+        Administre pacientes, médicos, consultas, tratamientos y recetas médicas
+        desde una interfaz centralizada y eficiente.
+    </p>
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-3 mb-4">
+        <div class="card text-center h-100 shadow-sm">
+            <div class="card-body">
+                <i class="fas fa-users fa-3x text-primary mb-3"></i>
+                <h5 class="card-title">Pacientes</h5>
+                <p class="card-text">Gestión de pacientes y sus datos</p>
+                <a href="{% url 'clinica:paciente_list' %}" class="btn btn-primary">
+                    Acceder
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3 mb-4">
+        <div class="card text-center h-100 shadow-sm">
+            <div class="card-body">
+                <i class="fas fa-user-md fa-3x text-success mb-3"></i>
+                <h5 class="card-title">Médicos</h5>
+                <p class="card-text">Gestión del personal médico</p>
+                <a href="{% url 'clinica:medico_list' %}" class="btn btn-success">
+                    Acceder
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3 mb-4">
+        <div class="card text-center h-100 shadow-sm">
+            <div class="card-body">
+                <i class="fas fa-stethoscope fa-3x text-info mb-3"></i>
+                <h5 class="card-title">Consultas</h5>
+                <p class="card-text">Registro de consultas médicas</p>
+                <a href="{% url 'clinica:consulta_list' %}" class="btn btn-info">
+                    Acceder
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3 mb-4">
+        <div class="card text-center h-100 shadow-sm">
+            <div class="card-body">
+                <i class="fas fa-pills fa-3x text-warning mb-3"></i>
+                <h5 class="card-title">Medicamentos</h5>
+                <p class="card-text">Catálogo de medicamentos</p>
+                <a href="{% url 'clinica:medicamento_list' %}" class="btn btn-warning">
+                    Acceder
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-header bg-dark text-white">
+                <h5 class="mb-0">
+                    <i class="fas fa-link"></i> Accesos Rápidos
+                </h5>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <h6><i class="fas fa-cog"></i> Administración</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="{% url 'clinica:especialidad_list' %}">
+                                <i class="fas fa-chevron-right"></i> Especialidades Médicas
+                            </a></li>
+                            <li><a href="{% url 'clinica:aseguradora_list' %}">
+                                <i class="fas fa-chevron-right"></i> Aseguradoras
+                            </a></li>
+                            <li><a href="{% url 'clinica:tratamiento_list' %}">
+                                <i class="fas fa-chevron-right"></i> Tratamientos
+                            </a></li>
+                            <li><a href="{% url 'clinica:receta_list' %}">
+                                <i class="fas fa-chevron-right"></i> Recetas Médicas
+                            </a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <h6><i class="fas fa-code"></i> API REST</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="/docs/" target="_blank">
+                                <i class="fas fa-book"></i> Documentación Swagger
+                            </a></li>
+                            <li><a href="/api/" target="_blank">
+                                <i class="fas fa-database"></i> Endpoints API
+                            </a></li>
+                            <li><a href="/admin/" target="_blank">
+                                <i class="fas fa-user-shield"></i> Panel de Administración
+                            </a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
